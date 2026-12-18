@@ -8,3 +8,6 @@ dist/
 # Java build
 target/
 
+
+# Local development env
+.env.dev
