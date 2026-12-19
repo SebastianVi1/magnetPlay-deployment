@@ -9,4 +9,4 @@
 	url = https://github.com/SebastianVi1/StreamTorrent-Api.git
 [submodule "Torrent-Api-py"]
 	path = Torrent-Api-py
-	url = https://github.com/SebastianVi1/Torrent-Api-py.git
+	url = https://github.com/Ryuk-me/Torrent-Api-py.git
